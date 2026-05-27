@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   BOLT Coaching Classes — global styles & reusable utilities
+   ============================================================ */
+
+@layer base {
+  :root {
+    scroll-behavior: smooth;
+  }
+
+  html {
+    scroll-padding-top: 88px; /* offset for sticky navbar on anchor jumps */
+  }
+
+  body {
+    @apply bg-mist font-body text-ink antialiased;
+    overflow-x: hidden;
+  }
+
+  /* Respect users who prefer reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  /* Slim, on-brand scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #eef2ff;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e3a9e;
+    border-radius: 999px;
+  }
+}
+
+@layer components {
+  /* Glassmorphism card surface used on dark sections */
+  .glass {
+    @apply border border-white/15 bg-white/10 backdrop-blur-md;
+  }
+
+  /* Section heading underline accent */
+  .heading-underline {
+    @apply relative inline-block;
+  }
+  .heading-underline::after {
+    content: '';
+    @apply absolute -bottom-3 left-1/2 h-1.5 w-2/3 -translate-x-1/2 rounded-full bg-bolt;
+  }
+
+  /* Form input/select shared styling */
+  .form-input {
+    @apply w-full rounded-xl border border-royal/15 bg-mist px-4 py-2.5 text-ink outline-none transition focus:border-royal-600 focus:ring-2 focus:ring-bolt/40;
+  }
+
+  /* Animated gradient text for the word "BOLT" */
+  .bolt-text {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(100deg, #ffd600, #fff3a3, #ffd600);
+    background-size: 200% auto;
+    text-shadow: 0 0 28px rgba(255, 214, 0, 0.45);
+    animation: gradientShift 6s ease infinite;
+  }
+}
+
+@layer utilities {
+  /* Subtle hero parallax dot grid */
+  .dot-grid {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+    background-size: 26px 26px;
+  }
+
+  /* Faculty card 3D flip helpers */
+  .perspective {
+    perspective: 1200px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06133D" />
+      <stop offset="0.55" stop-color="#0B1E5B" />
+      <stop offset="1" stop-color="#13297A" />
+    </linearGradient>
+    <linearGradient id="y" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE14D" />
+      <stop offset="1" stop-color="#FFD600" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#FFD600" stop-opacity="0.35" />
+      <stop offset="1" stop-color="#FFD600" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <path d="M640 70 L520 280 H600 L560 410 L700 200 H615 Z" fill="url(#y)" opacity="0.9" />
+  <text x="120" y="350" font-family="Poppins, Arial, sans-serif" font-size="92" font-weight="800" fill="#FFFFFF">
+    <tspan fill="url(#y)">BOLT</tspan> Coaching
+  </text>
+  <text x="122" y="430" font-family="Poppins, Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">Classes</text>
+  <text x="124" y="510" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="500" fill="#C7D2FE">Strong Basics. Bright Future.</text>
+</svg>
